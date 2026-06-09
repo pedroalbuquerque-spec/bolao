@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Bolão da Copa 2026 🔥</title>
+  <meta name="theme-color" content="#0a7d3c">
+  <style>
+    html,body{margin:0;padding:0;height:100%;background:#0a7d3c;overflow:hidden}
+    #carregando{
+      position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+      gap:14px;background:#0a7d3c;color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+      transition:opacity .4s;z-index:2
+    }
+    #carregando .bola{font-size:48px;animation:gira 1.1s linear infinite}
+    #carregando p{margin:0;font-size:16px;opacity:.9;font-weight:600}
+    @keyframes gira{to{transform:rotate(360deg)}}
+    iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}
+  </style>
+</head>
+<body>
+  <div id="carregando"><div class="bola">⚽</div><p>Carregando o bolão…</p></div>
+  <iframe
+    src="https://script.google.com/a/macros/qitech.com.br/s/AKfycbwPYlOe-T1CqzHyi70c0tvnFCdTEQpKp3Ode1QV6Gwraq7_VOrLprkWcemIfoLwYtRS/exec"
+    onload="var c=document.getElementById('carregando');c.style.opacity='0';setTimeout(function(){c.style.display='none'},400)"
+    allow="clipboard-write">
+  </iframe>
+</body>
+</html>
